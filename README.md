@@ -18,7 +18,6 @@ Bu uygulama, 2D koordinat sistemi üzerinde bir üçgenin **matris çarpımıyla
 - C# ile Windows Forms kullanılmıştır.
 - `PointF` dizileri ile üçgenin noktaları tanımlanmıştır.
 - `RotateMatrix` fonksiyonu ile 2D dönüşüm matrisi hesaplanmıştır.
-- Harflerin ters çıkmaması için `Graphics.ResetTransform()` ve koordinat düzeltmeleri uygulanmıştır.
 
 ## Yazar
 **Azo İsmail** – Öğrenci Numarası: 5230505081
